@@ -114,7 +114,8 @@ Analyze flux suppression
 Module	Purpose	Algorithm
 criticality_predictor.py	Predicts k-effective	Random Forest
 control_optimizer.py	Optimizes rod positions	Reinforcement Learning
-📝 License
+
+# 📝 License
 MIT License - Free for academic and research use
 
  # 🙏 Acknowledgments
@@ -125,4 +126,5 @@ Plotly for interactive visualizations
 Scikit-learn for ML tools
 
 # 💡 Pro Tip:
+
 For best performance, run the simulator in a maximized window to see all visualizations clearly!
