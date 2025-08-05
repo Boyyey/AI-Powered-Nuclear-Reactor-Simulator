@@ -1,0 +1,18 @@
+reactor_simulator/
+├── physics/
+│   ├── __init__.py
+│   ├── reactor_core.py
+│   └── materials.py
+├── ai/
+│   ├── __init__.py
+│   ├── criticality_predictor.py
+│   └── control_optimizer.py
+├── visualization/
+│   ├── __init__.py
+│   ├── core_visualizer.py
+│   └── dashboard.py
+├── app/
+│   ├── __init__.py
+│   └── main.py
+├── config.py
+└── requirements.txt
