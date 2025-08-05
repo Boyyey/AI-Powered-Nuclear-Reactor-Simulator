@@ -1,4 +1,4 @@
-⚛️ AI-Powered Nuclear Reactor Simulator 🚀
+# ⚛️ AI-Powered Nuclear Reactor Simulator 🚀
 
 A lightweight, pip-installable nuclear reactor simulator combining simplified physics with AI predictions. Perfect for educational purposes and reactor behavior visualization!
 
@@ -128,3 +128,4 @@ Scikit-learn for ML tools
 # 💡 Pro Tip:
 
 For best performance, run the simulator in a maximized window to see all visualizations clearly!
+
